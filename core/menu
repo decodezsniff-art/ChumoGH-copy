@@ -100,7 +100,7 @@ elif [[ -s /etc/adm-lite/styles.cpp ]]; then
 elif [[ -s "${SCPdir}/msg" ]]; then
     source "${SCPdir}/msg"
 else
-    wget -q --no-check-certificate -O /bin/ejecutar/msg https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/msg 2>/dev/null
+    wget -q --no-check-certificate -O /bin/ejecutar/msg https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/msg 2>/dev/null
     chmod +x /bin/ejecutar/msg 2>/dev/null
     [[ -s /bin/ejecutar/msg ]] && source /bin/ejecutar/msg
 fi
@@ -1058,7 +1058,7 @@ if [[ -f /etc/ADMcgh/bin/_multiK.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/_multiK.sh" ]]; then
     bash "${SCRIPT_DIR}/plugins/_multiK.sh" --check
 else
-    bash -c "$(curl -fsSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/_multiK.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/_multiK.sh)" --check
+    bash -c "$(curl -fsSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/_multiK.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/_multiK.sh)" --check
 fi
 ;;
 0)return;;
@@ -1196,7 +1196,7 @@ recuva1 () {
         bkp_script="/etc/adm-lite/flouds.sh"
     else
         mkdir -p /etc/ADMcgh/bin /etc/adm-lite
-        wget -q --no-check-certificate -O /etc/ADMcgh/bin/m_backup.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/m_backup.sh 2>/dev/null
+        wget -q --no-check-certificate -O /etc/ADMcgh/bin/m_backup.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/m_backup.sh 2>/dev/null
         cp -f /etc/ADMcgh/bin/m_backup.sh /etc/adm-lite/m_backup.sh 2>/dev/null
         chmod +x /etc/ADMcgh/bin/m_backup.sh /etc/adm-lite/m_backup.sh 2>/dev/null
         bkp_script="/etc/ADMcgh/bin/m_backup.sh"
@@ -3181,10 +3181,10 @@ menu_bannCheck(){
         if [[ $(grep -c "^#ChumoGH CheckBanner" /etc/pam.d/sshd) -eq 0 ]]; then
             print_center -ama " Descargando binario CheckBanner...."
             if [[ $(uname -m 2>/dev/null) != x86_64 ]]; then
-                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/aarch64/out.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/out.bin) && \
+                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/aarch64/out.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/out.bin) && \
                 chmod +x ${DEST}/out.bin && msg -verd "Universal [OK]" || msg -verm "[fail]"
             else
-                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/out.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/out.bin) && \
+                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/out.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/out.bin) && \
                 chmod +x ${DEST}/out.bin && msg -verd "x86_64 [OK]" || msg -verm "[fail]"
             fi
             cat >> /etc/pam.d/sshd <<EOF
@@ -3218,10 +3218,10 @@ echo -e "${banner_org}" > "${check_banner}"
         if [[ $(grep -c "^#ChumoGH CheckBanner" /etc/pam.d/sshd) -eq 0 ]]; then
             print_center -ama " Descargando binario CheckBanner...."
             if [[ $(uname -m 2>/dev/null) != x86_64 ]]; then
-                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/aarch64/out2.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/out2.bin) && \
+                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/aarch64/out2.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/out2.bin) && \
                 chmod +x ${DEST}/out.bin && msg -verd "Universal [OK]" || msg -verm "[fail]"
             else
-                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/out2.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/out2.bin) && \
+                (wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/out2.bin 2>/dev/null || wget -q -O ${DEST}/out.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/out2.bin) && \
                 chmod +x ${DEST}/out.bin && msg -verd "x86_64 [OK]" || msg -verm "[fail]"
             fi
             cat >> /etc/pam.d/sshd <<EOF
@@ -3329,7 +3329,7 @@ else
     elif [[ -s ${DEST}/v2r.bin ]]; then
         cp -f ${DEST}/v2r.bin /bin/v2r.sh
     else
-        wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/v2r.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/v2r.bin
+        wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/v2r.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/v2r.bin
     fi
     chmod +x /bin/v2r.sh
     /bin/v2r.sh
@@ -3338,11 +3338,11 @@ fi
 2)
 fix_v2ray_util
 if [[ -e /etc/v2ray/config.json ]]; then
-    _v2m="$(curl -fsSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/v2ray1.sh)"
+    _v2m="$(curl -fsSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/v2ray1.sh)"
     [[ -z "$_v2m" ]] && _v2m="$(curl -sSL https://www.dropbox.com/s/id3llagyfvwceyr/v2ray1.sh)"
     ( source <(echo "$_v2m") )
 else
-    ( source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/v2ray.sh) )
+    ( source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/v2ray.sh) )
 fi
 [[ -e /etc/v2ray/config.json ]] && { fix_v2ray_util; start_v2ray_service; }
 ;;
@@ -3356,7 +3356,7 @@ else
     elif [[ -s ${DEST}/xr.bin ]]; then
         cp -f ${DEST}/xr.bin /bin/xr.sh
     else
-        wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/xr.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/xr.bin
+        wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/xr.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/xr.bin
     fi
     chmod +x /bin/xr.sh
     /bin/xr.sh
@@ -3468,7 +3468,7 @@ start_checkUser(){
     # Rutas
     local bin_path="/bin/ejecutar/CheckUser"
     local check_sh="/usr/bin/check"
-	[[ $(uname -m 2> /dev/null) != x86_64 ]] && local _linkB='https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/aarch64/checkuser.bin' || local _linkB='https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/checkuser.bin'
+	[[ $(uname -m 2> /dev/null) != x86_64 ]] && local _linkB='https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/aarch64/checkuser.bin' || local _linkB='https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/checkuser.bin'
     
     # Crear directorio
     mkdir -p /bin/ejecutar
@@ -3715,7 +3715,7 @@ WantedBy=multi-user.target" > /etc/systemd/system/chekuser.service
 
 _onli() {
 
-    if wget --no-cache -O /usr/bin/onlineapp https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/onlineapp.sh &>/dev/null; then
+    if wget --no-cache -O /usr/bin/onlineapp https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/onlineapp.sh &>/dev/null; then
     	chmod +x /usr/bin/onlineapp
     	mkdir /etc/rec
     	del 1
@@ -5531,7 +5531,7 @@ esac
 _checkbanner_sh () {
 local _cb_dir="/etc/ADMcgh/bin"
 local _cb_sh="${_cb_dir}/banner.sh"
-local _cb_url="https://raw.githubusercontent.com/karl1999x/ChumoGH/refs/heads/main/plugins/banner.sh"
+local _cb_url="https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/refs/heads/main/plugins/banner.sh"
 msg -bar3
 local _pic
 [[ $(grep -c "^#ChumoGH CheckBannerSH" /etc/pam.d/sshd) -eq 0 ]] && _pic="\e[32m ACTIVAR" || _pic="\e[31mAPAGAR"
@@ -5850,7 +5850,7 @@ bash ${DEST}/ClashForAndroidGLOBAL.sh
 }
 
 iniciarsocks () {
-source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/refs/heads/main/core/SockPython.sh)
+source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/refs/heads/main/core/SockPython.sh)
 }
 
 ssrmenu() {
@@ -6111,7 +6111,7 @@ msg -bar3
 
 
 funFAILBAN () {
-[[ -f /etc/ADMcgh/bin/fai2ban ]] && bash /etc/ADMcgh/bin/fai2ban || source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/fai2ban 2>/dev/null || curl -sSL https://raw.githubusercontent.com/ChumoGH/chumogh-gmail.com/master/fai2ban)
+[[ -f /etc/ADMcgh/bin/fai2ban ]] && bash /etc/ADMcgh/bin/fai2ban || source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/fai2ban 2>/dev/null || curl -sSL https://raw.githubusercontent.com/ChumoGH/chumogh-gmail.com/master/fai2ban)
 fail2ban-testcases -x start 2>/dev/null
 fail2ban-client -x start 2>/dev/null
 }
@@ -6130,7 +6130,7 @@ selection=$(selection_fun 2)
 			elif [[ -f "${SCRIPT_DIR}/plugins/tcp.sh" ]]; then
 				source "${SCRIPT_DIR}/plugins/tcp.sh"
 			else
-				source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/tcp.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/tcp.sh)
+				source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/tcp.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/tcp.sh)
 			fi
 		;;
 		2)
@@ -6599,7 +6599,7 @@ if [[ -f /etc/ADMcgh/bin/certificadossl.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/certificadossl.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/certificadossl.sh"
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/certificadossl.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/certificadossl.sh)
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/certificadossl.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/certificadossl.sh)
 fi
 echo -e "cert = /etc/stunnel/stunnel.pem\nclient = no\nsocket = a:SO_REUSEADDR=1\nsocket = l:TCP_NODELAY=1\nsocket = r:TCP_NODELAY=1\n\n[stunnel]\nconnect = 127.0.0.1:${DPORT}\naccept = ${SSLPORT}" > /etc/stunnel/stunnel.conf
 sed -i 's/ENABLED=0/ENABLED=1/g' /etc/default/stunnel4
@@ -6915,7 +6915,7 @@ if [[ -f /etc/ADMcgh/bin/certificadossl.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/certificadossl.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/certificadossl.sh"
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/certificadossl.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/certificadossl.sh)
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/certificadossl.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/certificadossl.sh)
 fi
 echo "; It is recommended to drop root privileges if stunnel is started by root
 setuid = stunnel
@@ -7583,7 +7583,7 @@ if [[ -f /etc/ADMcgh/bin/certificadossl.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/certificadossl.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/certificadossl.sh"
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/certificadossl.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/certificadossl.sh)
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/certificadossl.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/certificadossl.sh)
 fi
 [[ -e /data/cert.crt && -e /data/cert.key ]] && {
 cat /data/cert.key > /data/xui.key
@@ -7671,7 +7671,7 @@ if [[ x"${_temp}" == x"running" ]]; then
 			elif [[ -f "${SCRIPT_DIR}/plugins/x-ui.sh" ]]; then
 				cp -f "${SCRIPT_DIR}/plugins/x-ui.sh" /usr/bin/x-ui
 			else
-				wget -q --no-check-certificate -O /usr/bin/x-ui https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/x-ui.sh 2>/dev/null || curl -o /usr/bin/x-ui -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/x-ui.sh
+				wget -q --no-check-certificate -O /usr/bin/x-ui https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/x-ui.sh 2>/dev/null || curl -o /usr/bin/x-ui -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/x-ui.sh
 			fi
 			chmod +x /usr/bin/x-ui
 			msg -ama "        UNLOCK SYSTEMCTL ...."
@@ -7732,7 +7732,7 @@ else
     elif [[ -s ${DEST}/v2r.bin ]]; then
         cp -f ${DEST}/v2r.bin /bin/v2r.sh
     else
-        wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/v2r.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/v2r.bin
+        wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/v2r.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/v2r.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/v2r.bin
     fi
     chmod +x /bin/v2r.sh
     /bin/v2r.sh
@@ -7741,11 +7741,11 @@ fi
 2)
 fix_v2ray_util
 if [[ -e /etc/v2ray/config.json ]]; then
-    _v2m="$(curl -fsSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/v2ray1.sh)"
+    _v2m="$(curl -fsSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/v2ray1.sh)"
     [[ -z "$_v2m" ]] && _v2m="$(curl -sSL https://www.dropbox.com/s/id3llagyfvwceyr/v2ray1.sh)"
     ( source <(echo "$_v2m") )
 else
-    ( source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/v2ray.sh) )
+    ( source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/v2ray.sh) )
 fi
 [[ -e /etc/v2ray/config.json ]] && { fix_v2ray_util; start_v2ray_service; }
 ;;
@@ -7759,7 +7759,7 @@ else
     elif [[ -s ${DEST}/xr.bin ]]; then
         cp -f ${DEST}/xr.bin /bin/xr.sh
     else
-        wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/xr.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/xr.bin
+        wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/xr.sh 2>/dev/null || wget -q --no-check-certificate -t3 -T3 -O /bin/xr.sh https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/V2ray/v2r.sh/xr.bin
     fi
     chmod +x /bin/xr.sh
     /bin/xr.sh
@@ -8413,7 +8413,7 @@ roleta 'apt-get install toilet -y'
 	echo -ne "	    DESCARGANDO BINARIO UDP V2.."
   [[ $(uname -m 2> /dev/null) != x86_64 ]] && {
   if [[ -f /etc/ADMcgh/bin/badvpn-udpgw ]]; then cp -f /etc/ADMcgh/bin/badvpn-udpgw /bin/badvpn-udpgw; chmod 777 /bin/badvpn-udpgw; msg -verd "[OK]";
-  elif wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/aarch64/badvpn-udpgw &>/dev/null || wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/badvpn-udpgw &>/dev/null ; then
+  elif wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/aarch64/badvpn-udpgw &>/dev/null || wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/badvpn-udpgw &>/dev/null ; then
   chmod 777 /bin/badvpn-udpgw
   msg -verd "[OK]"  
   else    
@@ -8426,7 +8426,7 @@ roleta 'apt-get install toilet -y'
   fi
   } || {   
   if [[ -f /etc/ADMcgh/bin/badvpn-udpgw ]]; then cp -f /etc/ADMcgh/bin/badvpn-udpgw /bin/badvpn-udpgw; chmod 777 /bin/badvpn-udpgw; msg -verd "[OK]";
-  elif wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/badvpn-udpgw &>/dev/null || wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/badvpn-udpgw &>/dev/null ; then
+  elif wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/badvpn-udpgw &>/dev/null || wget --no-cache -O /bin/badvpn-udpgw https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/badvpn-udpgw &>/dev/null ; then
   chmod 777 /bin/badvpn-udpgw
   msg -verd "[OK]"    
   else    
@@ -8671,14 +8671,14 @@ case ${selection} in
 12)tcpd && read -p " Enter";;
 13)web_min && read -p " Enter";;
 14)slow-dns && read -p " Enter";;
-15)source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/autoconfig.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/vi96sjxiqwdibo5/autoconfig.sh) && read -p " Enter";;
-16)source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/sslh-back3.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/m3qm4ekjbf2fg5m/sslh-back3.sh) && read -p " Enter";;
-17)source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/ws-java.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/k3sozjz9bzmucag/ws-java.sh) && read -p " Enter";;
+15)source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/autoconfig.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/vi96sjxiqwdibo5/autoconfig.sh) && read -p " Enter";;
+16)source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/sslh-back3.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/m3qm4ekjbf2fg5m/sslh-back3.sh) && read -p " Enter";;
+17)source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/ws-java.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/k3sozjz9bzmucag/ws-java.sh) && read -p " Enter";;
 #18)source <(curl -sSL ${_link}bphl0io0xn7u37g/brook.sh) && read -p " Enter";;
-18)source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/socks5.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/etvd71wl749kv7f/socks5.sh) && read -p " Enter";;
+18)source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/socks5.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/etvd71wl749kv7f/socks5.sh) && read -p " Enter";;
 #source <(curl -sSL https://www.dropbox.com/s/etvd71wl749kv7f/socks5.sh) 
 19)_funUDP && read -p " Enter";;
-20)source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/h_beta.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/ud4ux8kt4cgrljj/h_beta.sh) && read -p " Enter";;
+20)source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/h_beta.sh 2>/dev/null || curl -sSL https://www.dropbox.com/s/ud4ux8kt4cgrljj/h_beta.sh) && read -p " Enter";;
 #21)fun_chisel && read -p " Enter";;
 21)btorrent && read -p " Enter";;
 22)funBadVPN && read -p " Enter";;
@@ -8696,7 +8696,7 @@ case ${selection} in
 [[ -e /bin/firewall.bin ]] && firewall.bin || {
 msg -ama " Descargando binario UFW...." 
   [[ $(uname -m 2> /dev/null) != x86_64 ]] && {
-  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/aarch64/firewall.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/firewall.bin &>/dev/null) ; then
+  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/aarch64/firewall.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/firewall.bin &>/dev/null) ; then
   chmod +x ${DEST}/firewall.bin
   [[ -e /bin/firewall.bin ]] && rm -f /bin/firewall.bin
   ln -s ${DEST}/firewall.bin /bin/firewall.bin
@@ -8710,7 +8710,7 @@ msg -ama " Descargando binario UFW...."
   exit 0    
   fi
   } || {   
-  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/firewall.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/firewall.bin &>/dev/null) ; then
+  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/firewall.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/firewall.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/firewall.bin &>/dev/null) ; then
   chmod +x ${DEST}/firewall.bin
   [[ -e /bin/firewall.bin ]] && rm -f /bin/firewall.bin
   ln -s ${DEST}/firewall.bin /bin/firewall.bin
@@ -8735,7 +8735,7 @@ read -p " Enter";;
 [[ -e /bin/atoken_setup.bin ]] && atoken_setup.bin || {
 msg -ama " Descargando binario AToken...." 
   [[ $(uname -m 2> /dev/null) != x86_64 ]] && {
-  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/aarch64/atoken_setup.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/atoken_setup.bin &>/dev/null) ; then
+  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/aarch64/atoken_setup.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/aarch64/atoken_setup.bin &>/dev/null) ; then
   chmod +x ${DEST}/atoken_setup.bin
   [[ -e /bin/atoken_setup.bin ]] && rm -f /bin/atoken_setup.bin
   ln -s ${DEST}/atoken_setup.bin /bin/atoken_setup.bin
@@ -8749,7 +8749,7 @@ msg -ama " Descargando binario AToken...."
   exit 0    
   fi
   } || {   
-  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/atoken_setup.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/atoken_setup.bin &>/dev/null) ; then
+  if (wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/atoken_setup.bin &>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/atoken_setup.bin https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/atoken_setup.bin &>/dev/null) ; then
   chmod +x ${DEST}/atoken_setup.bin
   [[ -e /bin/atoken_setup.bin ]] && rm -f /bin/atoken_setup.bin
   ln -s ${DEST}/atoken_setup.bin /bin/atoken_setup.bin
@@ -8771,9 +8771,9 @@ read -p " Enter";;
 command -v curl >/dev/null 2>&1 || apt-get install -y curl &>/dev/null
 _bhttp_src=""
 if command -v curl >/dev/null 2>&1; then
-    _bhttp_src=$(curl -L -s --connect-timeout 4 "https://raw.githubusercontent.com/karl1999x/ChumoGH/refs/heads/main/core/menu-bhttp" 2>/dev/null)
+    _bhttp_src=$(curl -L -s --connect-timeout 4 "https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/refs/heads/main/core/menu-bhttp" 2>/dev/null)
 elif command -v wget >/dev/null 2>&1; then
-    _bhttp_src=$(wget -qO- -T 4 --no-check-certificate "https://raw.githubusercontent.com/karl1999x/ChumoGH/refs/heads/main/core/menu-bhttp" 2>/dev/null)
+    _bhttp_src=$(wget -qO- -T 4 --no-check-certificate "https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/refs/heads/main/core/menu-bhttp" 2>/dev/null)
 fi
 if [[ -n "$_bhttp_src" ]]; then
     bash -c "$_bhttp_src"
@@ -8781,7 +8781,7 @@ elif [[ -f /etc/ADMcgh/bin/bhttp.sh && -s /etc/ADMcgh/bin/bhttp.sh ]]; then
     bash /etc/ADMcgh/bin/bhttp.sh
 else
     mkdir -p /etc/ADMcgh/bin
-    wget -q --no-check-certificate -O /etc/ADMcgh/bin/bhttp.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/bhttp.sh 2>/dev/null && chmod +x /etc/ADMcgh/bin/bhttp.sh
+    wget -q --no-check-certificate -O /etc/ADMcgh/bin/bhttp.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/bhttp.sh 2>/dev/null && chmod +x /etc/ADMcgh/bin/bhttp.sh
     bash /etc/ADMcgh/bin/bhttp.sh
 fi
 read -p " Enter";;
@@ -8789,9 +8789,9 @@ read -p " Enter";;
 command -v curl >/dev/null 2>&1 || apt-get install -y curl &>/dev/null
 _hcr_src=""
 if command -v curl >/dev/null 2>&1; then
-    _hcr_src=$(curl -L -s --connect-timeout 4 "https://raw.githubusercontent.com/karl1999x/ChumoGH/refs/heads/main/core/menu-hcr" 2>/dev/null)
+    _hcr_src=$(curl -L -s --connect-timeout 4 "https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/refs/heads/main/core/menu-hcr" 2>/dev/null)
 elif command -v wget >/dev/null 2>&1; then
-    _hcr_src=$(wget -qO- -T 4 --no-check-certificate "https://raw.githubusercontent.com/karl1999x/ChumoGH/refs/heads/main/core/menu-hcr" 2>/dev/null)
+    _hcr_src=$(wget -qO- -T 4 --no-check-certificate "https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/refs/heads/main/core/menu-hcr" 2>/dev/null)
 fi
 if [[ -n "$_hcr_src" ]]; then
     bash -c "$_hcr_src"
@@ -8799,7 +8799,7 @@ elif [[ -f /etc/ADMcgh/bin/hcr.sh && -s /etc/ADMcgh/bin/hcr.sh ]]; then
     bash /etc/ADMcgh/bin/hcr.sh
 else
     mkdir -p /etc/ADMcgh/bin
-    wget -q --no-check-certificate -O /etc/ADMcgh/bin/hcr.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/hcr.sh 2>/dev/null && chmod +x /etc/ADMcgh/bin/hcr.sh
+    wget -q --no-check-certificate -O /etc/ADMcgh/bin/hcr.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/hcr.sh 2>/dev/null && chmod +x /etc/ADMcgh/bin/hcr.sh
     bash /etc/ADMcgh/bin/hcr.sh
 fi
 read -p " Enter";;
@@ -9022,7 +9022,7 @@ while :; do
             
             echo -ne " VERIFICANDO SISTEMA......"
             # Usando wget de forma más limpia con -qO
-            if wget -qO /usr/bin/autotumbs https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/tumbs.sh; then
+            if wget -qO /usr/bin/autotumbs https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/tumbs.sh; then
                 echo -e "${cor[2]} \033[1;32m OK \033[0m\n" && msg -bar3 
                 chmod +x /usr/bin/autotumbs
                 bash /usr/bin/autotumbs '--start' # Argumento para activar
@@ -9056,7 +9056,7 @@ while :; do
             aguarde # Se ejecuta la optimización también al desactivar
             
             echo -ne " VERIFICANDO SISTEMA......"
-            if wget -qO /usr/bin/autotumbs https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/tumbs.sh; then
+            if wget -qO /usr/bin/autotumbs https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/tumbs.sh; then
                 echo -e "${cor[2]} \033[1;32m OK \033[0m\n" && msg -bar3 
                 chmod +x /usr/bin/autotumbs
                 bash /usr/bin/autotumbs '--stop' # Argumento para desactivar
@@ -9143,7 +9143,7 @@ if [[ -f /etc/ADMcgh/bin/funciones.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/funciones.sh" ]]; then
     sudo bash "${SCRIPT_DIR}/plugins/funciones.sh"
 else
-    sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/funciones.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/funciones.sh)"
+    sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/funciones.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/funciones.sh)"
 fi
 }
 
@@ -9199,7 +9199,7 @@ if [[ -f /etc/ADMcgh/bin/sourcesfix.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/sourcesfix.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/sourcesfix.sh"
 else
-    source <(curl -sL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/sourcesfix.sh 2>/dev/null || curl -sL https://raw.githubusercontent.com/ChumoGH/ChumoGH-Script/master/back/sourcesfix.sh)
+    source <(curl -sL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/sourcesfix.sh 2>/dev/null || curl -sL https://raw.githubusercontent.com/ChumoGH/ChumoGH-Script/master/back/sourcesfix.sh)
 fi
 }
 
@@ -9209,7 +9209,7 @@ if [[ -f /etc/ADMcgh/bin/mod-v2ray.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/mod-v2ray.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/mod-v2ray.sh"
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/mod-v2ray.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/mod-v2ray.sh)
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/mod-v2ray.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/mod-v2ray.sh)
 fi
 }
 
@@ -9233,7 +9233,7 @@ case ${selection} in
 	clear
 echo " Desabilitando Servicios de AutOptimizacion" && sed -i "/ejecutar/d" /etc/crontab
 echo -ne " VERIFICANDO SISTEMA......"
-if wget https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/tumbs.sh &>/dev/null -O /usr/bin/autotumbs &>/dev/null ; then
+if wget https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/tumbs.sh &>/dev/null -O /usr/bin/autotumbs &>/dev/null ; then
 echo -e "${cor[2]} \033[1;32m EXITO \n" && msg -bar3 
 chmod +x /usr/bin/autotumbs &>/dev/null
 bash /usr/bin/autotumbs '--start'
@@ -9263,7 +9263,7 @@ read -p "Enter para Continuar"
 2)
 echo -e "Desabilitando Servicios de AutOptimizacion"
 echo -ne " VERIFICANDO SISTEMA......"
-if wget https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/tumbs.sh &>/dev/null -O /usr/bin/autotumbs &>/dev/null ; then
+if wget https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/tumbs.sh &>/dev/null -O /usr/bin/autotumbs &>/dev/null ; then
 echo -e "${cor[2]} \033[1;32m EXITO \n" && msg -bar3 
 chmod +x /usr/bin/autotumbs &>/dev/null 
 bash /usr/bin/autotumbs '--stop'
@@ -9401,16 +9401,16 @@ if [[ -f /etc/ADMcgh/bin/trojan-nao.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/trojan-nao.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/trojan-nao.sh"
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/trojan-nao.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/trojan-nao.sh)
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/trojan-nao.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/trojan-nao.sh)
 fi
 }
 
 btorrent () {
-[[ -f /etc/ADMcgh/bin/blockT.sh ]] && bash /etc/ADMcgh/bin/blockT.sh || source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/blockT.sh 2>/dev/null || curl -sSL https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/Extras/blockT.sh)
+[[ -f /etc/ADMcgh/bin/blockT.sh ]] && bash /etc/ADMcgh/bin/blockT.sh || source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/blockT.sh 2>/dev/null || curl -sSL https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/Extras/blockT.sh)
 }
 
 chora () {
-[[ -f /etc/ADMcgh/bin/zh.sh ]] && bash /etc/ADMcgh/bin/zh.sh || source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/zh.sh 2>/dev/null || curl -sSL https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/Extras/zh.sh)
+[[ -f /etc/ADMcgh/bin/zh.sh ]] && bash /etc/ADMcgh/bin/zh.sh || source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/zh.sh 2>/dev/null || curl -sSL https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/Plugins/Extras/zh.sh)
 }
 
 crea_pay () {
@@ -9723,7 +9723,7 @@ if [[ -f /etc/ADMcgh/bin/gnula.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/plugins/gnula.sh" ]]; then
     source "${SCRIPT_DIR}/plugins/gnula.sh" --menu
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/gnula.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/gnula.sh) --menu
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/gnula.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/gnula.sh) --menu
 fi
 return 0
 }
@@ -9789,7 +9789,7 @@ if [[ -f /etc/ADMcgh/bin/root-pass.sh ]]; then
 elif [[ -f "${SCRIPT_DIR}/bin/root-pass.sh" ]]; then
     source "${SCRIPT_DIR}/bin/root-pass.sh"
 else
-    source <(curl -sSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/root-pass.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/root-pass.sh)
+    source <(curl -sSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/root-pass.sh 2>/dev/null || wget -qO- https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/root-pass.sh)
 fi
 }
 
@@ -9839,7 +9839,7 @@ if [[ -f /etc/ADMcgh/bin/killssh ]]; then
     true
 elif [[ -f "${SCRIPT_DIR}/plugins/killSSH.sh" ]]; then
     cp -f "${SCRIPT_DIR}/plugins/killSSH.sh" ${DEST}/killssh
-elif wget -q --no-check-certificate -O ${DEST}/killssh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/killSSH.sh 2>/dev/null; then
+elif wget -q --no-check-certificate -O ${DEST}/killssh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/killSSH.sh 2>/dev/null; then
     true
 else
     wget https://www.dropbox.com/scl/fi/cx7t2bt22fm0gx6uxq5da/killSSH.sh?rlkey=4h8pbxug705gv7pvv2e40jjnf &>/dev/null -O ${DEST}/killssh &>/dev/null

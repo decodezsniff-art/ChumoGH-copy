@@ -1,6 +1,6 @@
 #!/bin/bash
 echo ""
-wget -q -O /tmp/ssr https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/msg 
+wget -q -O /tmp/ssr https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/msg 
 cat /tmp/ssr > /tmp/ssrrmu.sh
 wget -q -O /tmp/ssr https://www.dropbox.com/s/1he3n0b7e4bpu0g/C-SSR.sh
 cat /tmp/ssr >> /tmp/ssrrmu.sh

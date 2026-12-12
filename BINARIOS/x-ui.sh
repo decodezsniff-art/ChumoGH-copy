@@ -10,7 +10,7 @@ if [[ -f /bin/ejecutar/msg ]]; then
 elif [[ -f /etc/adm-lite/msg ]]; then
     source /etc/adm-lite/msg
 else
-    source <(curl -fsSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/styles.cpp 2>/dev/null || curl -fsSL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/msg 2>/dev/null)
+    source <(curl -fsSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/styles.cpp 2>/dev/null || curl -fsSL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/msg 2>/dev/null)
 fi
 
 command -v msg >/dev/null 2>&1 || msg() {

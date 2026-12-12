@@ -103,7 +103,7 @@ install_btun() {
         cp -f "/root/ChumoGH/bin/x86_64/BTUN" /bin/BTUN
         chmod +x ${DEST}/BTUN /bin/BTUN
         msg -verd "[OK] Binario instalado"
-    elif wget --no-check-certificate -t3 -T3 -O ${DEST}/BTUN https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/BTUN 2>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/BTUN https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/BTUN &>/dev/null ; then
+    elif wget --no-check-certificate -t3 -T3 -O ${DEST}/BTUN https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/BTUN 2>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/BTUN https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/BTUN &>/dev/null ; then
         chmod +x ${DEST}/BTUN
         [[ -e /bin/BTUN ]] && rm -f /bin/BTUN
         ln -s ${DEST}/BTUN /bin/BTUN
@@ -252,7 +252,7 @@ install_bhttp() {
         cp -f "/root/ChumoGH/bin/x86_64/BHTTP" /bin/BHTTP
         chmod +x ${DEST}/BHTTP /bin/BHTTP
         msg -verd "[OK] Binario instalado"
-    elif wget --no-check-certificate -t3 -T3 -O ${DEST}/BHTTP https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/BHTTP 2>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/BHTTP https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/BHTTP &>/dev/null ; then
+    elif wget --no-check-certificate -t3 -T3 -O ${DEST}/BHTTP https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/BHTTP 2>/dev/null || wget --no-check-certificate -t3 -T3 -O ${DEST}/BHTTP https://raw.githubusercontent.com/ChumoGH/ADMcgh/main/BINARIOS/x86_64/BHTTP &>/dev/null ; then
         chmod +x ${DEST}/BHTTP
         [[ -e /bin/BHTTP ]] && rm -f /bin/BHTTP
         ln -s ${DEST}/BHTTP /bin/BHTTP

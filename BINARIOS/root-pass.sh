@@ -1,7 +1,7 @@
 #!/bin/sh
 #Autor: Henry Chumo 
 #Alias : ChumoGH
-[[ -e /bin/ejecutar/msg ]] && source /bin/ejecutar/msg || source <(curl -sL https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/styles.cpp)
+[[ -e /bin/ejecutar/msg ]] && source /bin/ejecutar/msg || source <(curl -sL https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/styles.cpp)
 
 _mssBOT () {
     return 0

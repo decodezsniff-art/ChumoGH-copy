@@ -155,7 +155,7 @@ install_hcr() {
     if [[ -f "/root/ChumoGH/bin/x86_64/HCR" ]]; then
         cp -f "/root/ChumoGH/bin/x86_64/HCR" "$BIN_PATH"
         chmod +x "$BIN_PATH"
-    elif wget -q -O "$BIN_PATH" "https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/x86_64/HCR" || wget -q -O "$BIN_PATH" "$BIN_URL"; then
+    elif wget -q -O "$BIN_PATH" "https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/x86_64/HCR" || wget -q -O "$BIN_PATH" "$BIN_URL"; then
         chmod +x "$BIN_PATH"
     else
         echo -e "\033[0;31m Error al descargar el binario.\033[0m"

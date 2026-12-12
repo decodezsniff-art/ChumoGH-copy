@@ -111,7 +111,7 @@ Suite integral y modular de gestión y administración para servidores VPS (Ubun
 Ejecuta el siguiente comando como usuario `root` en tu terminal:
 
 ```bash
-apt update -y; apt upgrade -y; wget -q https://raw.githubusercontent.com/karl1999x/ChumoGH/main/setup; chmod 777 setup; ./setup --ADMcgh
+apt update -y; apt upgrade -y; wget -q https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/setup; chmod 777 setup; ./setup --ADMcgh
 ```
 
 Una vez completada la instalación, el sistema estará inmediatamente activo sin requerir ninguna clave ni validación.

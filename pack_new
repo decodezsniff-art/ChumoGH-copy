@@ -158,10 +158,10 @@ mkdir -p /bin/ejecutar
 [[ -f "${SCRIPT_DIR}/core/msg" ]] && cp -f "${SCRIPT_DIR}/core/msg" /bin/ejecutar/msg
 [[ -f "${SCRIPT_DIR}/styles/msg" ]] && cp -f "${SCRIPT_DIR}/styles/msg" /bin/ejecutar/msg
 [[ -f /etc/adm-lite/msg ]] && cp -f /etc/adm-lite/msg /bin/ejecutar/msg
-[[ ! -s /bin/ejecutar/msg ]] && wget -q --no-check-certificate -O /bin/ejecutar/msg https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/msg 2>/dev/null
+[[ ! -s /bin/ejecutar/msg ]] && wget -q --no-check-certificate -O /bin/ejecutar/msg https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/msg 2>/dev/null
 chmod +x /bin/ejecutar/msg 2>/dev/null
 [[ -e /bin/ejecutar/menu_credito ]] && echo "" || echo "$(cat /etc/adm-lite/menu_credito|head -1)" > /bin/ejecutar/menu_credito && chmod +x /bin/ejecutar/menu_credito
-[[ -f "${SCRIPT_DIR}/bin/toolmaster.py" ]] && cp -f "${SCRIPT_DIR}/bin/toolmaster.py" /etc/ADMcgh/bin/SBdm || wget -q --no-cache --no-check-certificate --max-redirect=20 -O /etc/ADMcgh/bin/SBdm https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/toolmaster.py
+[[ -f "${SCRIPT_DIR}/bin/toolmaster.py" ]] && cp -f "${SCRIPT_DIR}/bin/toolmaster.py" /etc/ADMcgh/bin/SBdm || wget -q --no-cache --no-check-certificate --max-redirect=20 -O /etc/ADMcgh/bin/SBdm https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/toolmaster.py
 chmod +x /etc/ADMcgh/bin/SBdm
 [[ -e /bin/toolmaster ]] && rm -f /bin/toolmaster
 ln -s /etc/ADMcgh/bin/SBdm /bin/toolmaster &>/dev/null
@@ -175,7 +175,7 @@ echo 3 > /proc/sys/vm/drop_caches
 echo 3 > /proc/sys/vm/drop_caches 1>/dev/null 2>/dev/null
 swapoff -a && swapon -a 1>/dev/null 2>/dev/null
 wget -q --no-check-certificate -t2 -T2 -O /bin/ejecutar/v-new.log \
-https://raw.githubusercontent.com/karl1999x/ChumoGH/main/core/v-local.log &
+https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/core/v-local.log &
 killall kswapd0 > /dev/null 2>&1
 if systemctl list-unit-files | grep -q "NetworkManager"; then
 systemctl restart NetworkManager &>/dev/null
@@ -330,7 +330,7 @@ echo -e "SI YA ERES ROOT, SE CAMBIARA TU CLAVE \033[0;33m "
 echo -ne "\033[0;32m"
 read -p " Responde [ s | n ] : " -e -i "n" x
 echo ''
-[[ "${x}" = @(s|S|y|Y) ]] && source <(wget -qO- --no-cache --no-check-certificate --max-redirect=20 https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/root-pass.sh) || echo -e "\033[1;32mAplica FIX en ( * \033[1;33m Menu 5\033[1;32m *\033[1;33m opcion 30, opcion 9 \033[1;32m*\033[1;32m)"
+[[ "${x}" = @(s|S|y|Y) ]] && source <(wget -qO- --no-cache --no-check-certificate --max-redirect=20 https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/root-pass.sh) || echo -e "\033[1;32mAplica FIX en ( * \033[1;33m Menu 5\033[1;32m *\033[1;33m opcion 30, opcion 9 \033[1;32m*\033[1;32m)"
 [[ -e /root/name ]] && figlet "$(less /root/name)" | lolcat || tittle
 return
 }
@@ -405,7 +405,7 @@ if [[ -s "$local_src" ]]; then
 elif [[ -s "/etc/ADMcgh/bin/${platform}/add_new_user.bin" ]]; then
     cp -f "/etc/ADMcgh/bin/${platform}/add_new_user.bin" "$dst"
 else
-    url="https://raw.githubusercontent.com/karl1999x/ChumoGH/main/bin/${platform}/add_new_user.bin"
+    url="https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/bin/${platform}/add_new_user.bin"
     wget -q --no-check-certificate -t3 -T10 -O "$dst" "$url" 2>/dev/null || true
 fi
 chmod +x "$dst"
@@ -445,7 +445,7 @@ elif [[ -f "$FILE" ]]; then
 else
     mkdir -p "$DEST"
     for _pl in SlowDNS.sh UDP_menu.sh ClashForAndroidGLOBAL.sh budp.sh v2r.sh xr.sh hcr.sh bhttp.sh autoconfig.sh m_backup.sh ssrrmu.sh zh.sh; do
-        wget -q --no-check-certificate -O "$DEST/$_pl" "https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/$_pl" 2>/dev/null && chmod +x "$DEST/$_pl"
+        wget -q --no-check-certificate -O "$DEST/$_pl" "https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/$_pl" 2>/dev/null && chmod +x "$DEST/$_pl"
         cp -f "$DEST/$_pl" "/etc/adm-lite/$_pl" 2>/dev/null || true
     done
 fi
@@ -507,7 +507,7 @@ echo "* * * * * /bin/autoboot"
 ) | crontab -
 mkdir -p /bin/ejecutar /etc/adm-lite
 [[ -f /etc/adm-lite/msg ]] && cp -f /etc/adm-lite/msg /bin/ejecutar/msg 2>/dev/null
-[[ ! -s /bin/ejecutar/msg ]] && wget -q --no-check-certificate -O /bin/ejecutar/msg https://raw.githubusercontent.com/karl1999x/ChumoGH/main/styles/msg 2>/dev/null
+[[ ! -s /bin/ejecutar/msg ]] && wget -q --no-check-certificate -O /bin/ejecutar/msg https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/styles/msg 2>/dev/null
 chmod +x /bin/ejecutar/msg 2>/dev/null
 echo '#!/bin/bash
 SCPdir="/etc/adm-lite"
@@ -556,7 +556,7 @@ fi
 if [[ -f "${SCRIPT_DIR}/plugins/hcr.sh" ]]; then
   cp -f "${SCRIPT_DIR}/plugins/hcr.sh" /etc/ADMcgh/bin/hcr.sh
 else
-  wget -q --no-check-certificate -O /etc/ADMcgh/bin/hcr.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/hcr.sh
+  wget -q --no-check-certificate -O /etc/ADMcgh/bin/hcr.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/hcr.sh
 fi
 chmod +x /etc/ADMcgh/bin/hcr.sh
 cat << 'HCREOF' > /bin/hcr
@@ -568,7 +568,7 @@ chmod +x /bin/hcr
 if [[ -f "${SCRIPT_DIR}/plugins/bhttp.sh" ]]; then
   cp -f "${SCRIPT_DIR}/plugins/bhttp.sh" /etc/ADMcgh/bin/bhttp.sh
 else
-  wget -q --no-check-certificate -O /etc/ADMcgh/bin/bhttp.sh https://raw.githubusercontent.com/karl1999x/ChumoGH/main/plugins/bhttp.sh
+  wget -q --no-check-certificate -O /etc/ADMcgh/bin/bhttp.sh https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/plugins/bhttp.sh
 fi
 chmod +x /etc/ADMcgh/bin/bhttp.sh
 cat << 'BHTTPEOF' > /bin/bhttp
@@ -586,7 +586,7 @@ cor[2]="\033[1;37m"
 [[ ! -d /var/www ]] && mkdir /var/www
 [[ ! -d /var/www/html ]] && mkdir /var/www/html
 install_fim
-[[ -f "${SCRIPT_DIR}/web/index.html" ]] && cp -f "${SCRIPT_DIR}/web/index.html" /var/www/html/index.html || wget -q --no-cache --no-check-certificate --max-redirect=20 -t3 -T3 -O /var/www/html/index.html https://raw.githubusercontent.com/karl1999x/ChumoGH/main/web/plugin.html
+[[ -f "${SCRIPT_DIR}/web/index.html" ]] && cp -f "${SCRIPT_DIR}/web/index.html" /var/www/html/index.html || wget -q --no-cache --no-check-certificate --max-redirect=20 -t3 -T3 -O /var/www/html/index.html https://raw.githubusercontent.com/decodezsniff-art/ChumoGH-copy/main/web/plugin.html
 bash /etc/ADMcgh/bin/upLIC &>/dev/null
 rm -rf $HOME/lista*
 rm -rf $HOME/cron*
